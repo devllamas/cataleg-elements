@@ -10,4 +10,7 @@ import { RouterOutlet } from '@angular/router';
 })
 export class AppComponent {
   title = 'cataleg-elements';
+  constructor() {
+    console.log('AppComponent carregat correctament!');
+  }
 }
